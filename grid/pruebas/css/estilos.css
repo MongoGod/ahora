@@ -1,0 +1,45 @@
+.cu{
+    display: grid;
+    grid-template-rows: auto auto auto;
+    grid-template-areas: 'h h h h h'
+                         'm m m a a'
+                         'f f f f f';
+}
+
+.boxed{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.cont{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+img{
+    height: 200px;
+}
+
+.h{
+    grid-area: h;
+    background-color: rgb(0, 102, 39);
+}
+
+.m{
+    grid-area: m;
+    background-color: rgb(197, 176, 149);
+}
+
+.a{
+    grid-area: a;
+    background-color: rgb(190, 155, 79);
+}
+
+.f{
+    grid-area: f;
+    background-color: rgb(159, 255, 255);
+}
